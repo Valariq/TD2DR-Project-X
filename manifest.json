@@ -1,6 +1,6 @@
 {
- "version": "1.0.0",
- "generated": "2026-12-18T18:21:51Z",
+ "version": "1.0.1",
+ "generated": "2026-12-18T18:33:51Z",
  "files": [
   {
    "path": "game/TD2DR Project X.exe",
@@ -426,6 +426,11 @@
    "path": "game/sonic-game-over.otf",
    "crc32": "5d645734",
    "size": 15628
+  },
+  {
+   "path": "server/DisasterServer.exe",
+   "crc32": "42c9844b",
+   "size": 687384
   }
  ]
 }
