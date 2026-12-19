@@ -1,11 +1,11 @@
 {
- "version": "0.8.5",
- "generated": "2026-12-19T10:08:22Z",
+ "version": "0.8.6",
+ "generated": "2026-12-19T13:30:09Z",
  "files": [
   {
    "path": "game/TD2DR Project X.exe",
-   "crc32": "b3aef85d",
-   "size": 23451648
+   "crc32": "ee8c1703",
+   "size": 23467008
   },
   {
    "path": "game/data.dll",
@@ -24,8 +24,8 @@
   },
   {
    "path": "game/game.dat",
-   "crc32": "f6e28e78",
-   "size": 46535358
+   "crc32": "40d72bab",
+   "size": 46818634
   },
   {
    "path": "game/hwid.dll",
