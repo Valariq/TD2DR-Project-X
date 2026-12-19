@@ -1,11 +1,11 @@
 {
- "version": "1.0.2",
- "generated": "2026-12-19T08:24:57Z",
+ "version": "1.0.3",
+ "generated": "2026-12-19T08:41:49Z",
  "files": [
   {
    "path": "game/TD2DR Project X.exe",
-   "crc32": "4abb527e",
-   "size": 23389696
+   "crc32": "020e61c2",
+   "size": 23390720
   },
   {
    "path": "game/data.dll",
