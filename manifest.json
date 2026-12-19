@@ -1,11 +1,11 @@
 {
- "version": "1.0.3",
- "generated": "2026-12-19T08:41:49Z",
+ "version": "0.8.5",
+ "generated": "2026-12-19T10:08:22Z",
  "files": [
   {
    "path": "game/TD2DR Project X.exe",
-   "crc32": "020e61c2",
-   "size": 23390720
+   "crc32": "b3aef85d",
+   "size": 23451648
   },
   {
    "path": "game/data.dll",
@@ -14,8 +14,8 @@
   },
   {
    "path": "game/data.win",
-   "crc32": "051f2ebd",
-   "size": 670988
+   "crc32": "056758bb",
+   "size": 2915486
   },
   {
    "path": "game/disnet.dll",
@@ -24,8 +24,8 @@
   },
   {
    "path": "game/game.dat",
-   "crc32": "deae5409",
-   "size": 43177870
+   "crc32": "f6e28e78",
+   "size": 46535358
   },
   {
    "path": "game/hwid.dll",
@@ -408,28 +408,13 @@
    "size": 150
   },
   {
-   "path": "game/snd_bos.ogg",
-   "crc32": "efe1f29d",
-   "size": 2063672
-  },
-  {
-   "path": "game/snd_rain.ogg",
-   "crc32": "6d90d6d1",
-   "size": 1016622
-  },
-  {
-   "path": "game/snd_waterdrops.ogg",
-   "crc32": "c112e981",
-   "size": 279469
-  },
-  {
    "path": "game/sonic-game-over.otf",
    "crc32": "5d645734",
    "size": 15628
   },
   {
    "path": "server/DisasterServer.exe",
-   "crc32": "42c9844b",
+   "crc32": "1e5c6999",
    "size": 687384
   }
  ]
