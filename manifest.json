@@ -1,6 +1,6 @@
 {
  "version": "0.1",
- "generated": "2026-12-19T19:12:01Z",
+ "generated": "2026-12-19T19:19:46Z",
  "files": [
   {
    "path": "game/TD2DR Project X.exe",
@@ -414,7 +414,7 @@
   },
   {
    "path": "server/DisasterServer.exe",
-   "crc32": "17fc5918",
+   "crc32": "3b13fa63",
    "size": 690559
   }
  ]
