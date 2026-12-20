@@ -1,6 +1,6 @@
 {
  "version": "0.1",
- "generated": "2026-12-20T08:28:31Z",
+ "generated": "2026-12-20T08:30:24Z",
  "files": [
   {
    "path": "game/TD2DR Project X.exe",
@@ -8,14 +8,409 @@
    "size": 23545856
   },
   {
+   "path": "game/data.dll",
+   "crc32": "bfb477e4",
+   "size": 11264
+  },
+  {
    "path": "game/data.win",
    "crc32": "056758bb",
    "size": 2915486
   },
   {
+   "path": "game/disnet.dll",
+   "crc32": "7e4349f0",
+   "size": 36352
+  },
+  {
    "path": "game/game.dat",
    "crc32": "a3d9dd66",
    "size": 47291042
+  },
+  {
+   "path": "game/hwid.dll",
+   "crc32": "a934a8ce",
+   "size": 12800
+  },
+  {
+   "path": "game/mus_act9.ogg",
+   "crc32": "31b46903",
+   "size": 1143362
+  },
+  {
+   "path": "game/mus_act9_chase.ogg",
+   "crc32": "90a4d826",
+   "size": 1367510
+  },
+  {
+   "path": "game/mus_amy_lms.ogg",
+   "crc32": "5f96abc1",
+   "size": 4337250
+  },
+  {
+   "path": "game/mus_angelisland.ogg",
+   "crc32": "5ceb1dd5",
+   "size": 3588854
+  },
+  {
+   "path": "game/mus_angelisland_chase.ogg",
+   "crc32": "1e30af7a",
+   "size": 1033702
+  },
+  {
+   "path": "game/mus_blaze_lms.ogg",
+   "crc32": "1711b45c",
+   "size": 3555717
+  },
+  {
+   "path": "game/mus_bluespheres.ogg",
+   "crc32": "323a8470",
+   "size": 3492239
+  },
+  {
+   "path": "game/mus_cream_lms.ogg",
+   "crc32": "83dc2724",
+   "size": 3039485
+  },
+  {
+   "path": "game/mus_darktower.ogg",
+   "crc32": "f249625b",
+   "size": 4609660
+  },
+  {
+   "path": "game/mus_darktower_chase.ogg",
+   "crc32": "eeb554a3",
+   "size": 3033300
+  },
+  {
+   "path": "game/mus_deserttown.ogg",
+   "crc32": "5062e1c5",
+   "size": 1963993
+  },
+  {
+   "path": "game/mus_deserttown_chase.ogg",
+   "crc32": "e0003d68",
+   "size": 1493145
+  },
+  {
+   "path": "game/mus_dotdotdot.ogg",
+   "crc32": "426417fd",
+   "size": 4190211
+  },
+  {
+   "path": "game/mus_dotdotdot2.ogg",
+   "crc32": "7bf098a6",
+   "size": 4440484
+  },
+  {
+   "path": "game/mus_dotdotdot_chase.ogg",
+   "crc32": "79757c47",
+   "size": 1272100
+  },
+  {
+   "path": "game/mus_double.ogg",
+   "crc32": "75d2efa1",
+   "size": 2275744
+  },
+  {
+   "path": "game/mus_egg_lms.ogg",
+   "crc32": "51126281",
+   "size": 3272863
+  },
+  {
+   "path": "game/mus_exewin.ogg",
+   "crc32": "d3b3c838",
+   "size": 457197
+  },
+  {
+   "path": "game/mus_fartzone.ogg",
+   "crc32": "c724eafe",
+   "size": 2820170
+  },
+  {
+   "path": "game/mus_fartzone_chase.ogg",
+   "crc32": "e298ba83",
+   "size": 978000
+  },
+  {
+   "path": "game/mus_fatalfog.ogg",
+   "crc32": "83759a9f",
+   "size": 1018055
+  },
+  {
+   "path": "game/mus_hauntdream.ogg",
+   "crc32": "8e6acd6d",
+   "size": 4246101
+  },
+  {
+   "path": "game/mus_hauntdream_chase.ogg",
+   "crc32": "ed15dc16",
+   "size": 1292993
+  },
+  {
+   "path": "game/mus_hideandseek2.ogg",
+   "crc32": "07d2769b",
+   "size": 3812329
+  },
+  {
+   "path": "game/mus_hideandseek2_chase.ogg",
+   "crc32": "13f3b5ca",
+   "size": 1346579
+  },
+  {
+   "path": "game/mus_hill.ogg",
+   "crc32": "5cb9fd0a",
+   "size": 4113374
+  },
+  {
+   "path": "game/mus_hill_chase.ogg",
+   "crc32": "23ffd4f5",
+   "size": 1090923
+  },
+  {
+   "path": "game/mus_jg_lose.ogg",
+   "crc32": "8c113bdb",
+   "size": 1351360
+  },
+  {
+   "path": "game/mus_jg_win.ogg",
+   "crc32": "83588cca",
+   "size": 463713
+  },
+  {
+   "path": "game/mus_kindandfair.ogg",
+   "crc32": "368ab581",
+   "size": 772121
+  },
+  {
+   "path": "game/mus_kindandfair_chase.ogg",
+   "crc32": "8f6a3982",
+   "size": 1042520
+  },
+  {
+   "path": "game/mus_knux_lms.ogg",
+   "crc32": "95103c5b",
+   "size": 3738772
+  },
+  {
+   "path": "game/mus_limpcity.ogg",
+   "crc32": "984c11c1",
+   "size": 1863013
+  },
+  {
+   "path": "game/mus_limpcity_chase.ogg",
+   "crc32": "5da61931",
+   "size": 1571267
+  },
+  {
+   "path": "game/mus_lobby.ogg",
+   "crc32": "d6e43723",
+   "size": 4556237
+  },
+  {
+   "path": "game/mus_lobby_epic.ogg",
+   "crc32": "bc5e7086",
+   "size": 611964
+  },
+  {
+   "path": "game/mus_logo.ogg",
+   "crc32": "56a1b796",
+   "size": 142716
+  },
+  {
+   "path": "game/mus_majinforest.ogg",
+   "crc32": "0b66311a",
+   "size": 556206
+  },
+  {
+   "path": "game/mus_majinforest_chase.ogg",
+   "crc32": "95dc773b",
+   "size": 2238536
+  },
+  {
+   "path": "game/mus_marblezone.ogg",
+   "crc32": "9eed5e3c",
+   "size": 1172369
+  },
+  {
+   "path": "game/mus_marblezone_chase.ogg",
+   "crc32": "16ec9742",
+   "size": 1359624
+  },
+  {
+   "path": "game/mus_marijuna.ogg",
+   "crc32": "307a403e",
+   "size": 907523
+  },
+  {
+   "path": "game/mus_marijuna_chase.ogg",
+   "crc32": "d149f8b8",
+   "size": 605126
+  },
+  {
+   "path": "game/mus_menu.ogg",
+   "crc32": "20eeeb6a",
+   "size": 524210
+  },
+  {
+   "path": "game/mus_mindfuck.ogg",
+   "crc32": "3b62ac43",
+   "size": 2681908
+  },
+  {
+   "path": "game/mus_minigame.ogg",
+   "crc32": "fd0b83c3",
+   "size": 1863373
+  },
+  {
+   "path": "game/mus_nastyparadise.ogg",
+   "crc32": "5b709422",
+   "size": 2737969
+  },
+  {
+   "path": "game/mus_nastyparadise_chase.ogg",
+   "crc32": "a1ad56a6",
+   "size": 1244751
+  },
+  {
+   "path": "game/mus_neo_phase2.ogg",
+   "crc32": "4d71212e",
+   "size": 1224107
+  },
+  {
+   "path": "game/mus_neo_theme.ogg",
+   "crc32": "7fb8a44c",
+   "size": 2196638
+  },
+  {
+   "path": "game/mus_notperfect.ogg",
+   "crc32": "81221b72",
+   "size": 1962141
+  },
+  {
+   "path": "game/mus_notperfect_chase.ogg",
+   "crc32": "e5aa522f",
+   "size": 1306773
+  },
+  {
+   "path": "game/mus_pricelessfreedom.ogg",
+   "crc32": "08511753",
+   "size": 834108
+  },
+  {
+   "path": "game/mus_pricelessfreedom_chase.ogg",
+   "crc32": "84db32e0",
+   "size": 421541
+  },
+  {
+   "path": "game/mus_ravimemist.ogg",
+   "crc32": "740d0e13",
+   "size": 2092460
+  },
+  {
+   "path": "game/mus_ravimemist_chase.ogg",
+   "crc32": "53805bb0",
+   "size": 1731616
+  },
+  {
+   "path": "game/mus_rouge_lms.ogg",
+   "crc32": "cebc5862",
+   "size": 3629014
+  },
+  {
+   "path": "game/mus_sally_lms.ogg",
+   "crc32": "750bae31",
+   "size": 3422888
+  },
+  {
+   "path": "game/mus_shadow_lms.ogg",
+   "crc32": "3a6a3eb4",
+   "size": 5085269
+  },
+  {
+   "path": "game/mus_solotheme.ogg",
+   "crc32": "1d7874d3",
+   "size": 2067388
+  },
+  {
+   "path": "game/mus_surge_lms.ogg",
+   "crc32": "aaac1345",
+   "size": 4166722
+  },
+  {
+   "path": "game/mus_survwin.ogg",
+   "crc32": "28949371",
+   "size": 415321
+  },
+  {
+   "path": "game/mus_tails_lms.ogg",
+   "crc32": "5bae91d7",
+   "size": 3208016
+  },
+  {
+   "path": "game/mus_timeover.ogg",
+   "crc32": "8b3a9273",
+   "size": 427512
+  },
+  {
+   "path": "game/mus_torturecave.ogg",
+   "crc32": "fa0a4560",
+   "size": 2665568
+  },
+  {
+   "path": "game/mus_torturecave_chase.ogg",
+   "crc32": "6dddddc4",
+   "size": 996700
+  },
+  {
+   "path": "game/mus_trip_lms.ogg",
+   "crc32": "542ca1be",
+   "size": 3845901
+  },
+  {
+   "path": "game/mus_volcanovalley.ogg",
+   "crc32": "2fd3196b",
+   "size": 2689479
+  },
+  {
+   "path": "game/mus_volcanovalley_chase.ogg",
+   "crc32": "b84f0241",
+   "size": 1142299
+  },
+  {
+   "path": "game/mus_waiting.ogg",
+   "crc32": "f3605508",
+   "size": 992510
+  },
+  {
+   "path": "game/mus_weedzone.ogg",
+   "crc32": "13e67ba7",
+   "size": 937988
+  },
+  {
+   "path": "game/mus_weedzone_chase.ogg",
+   "crc32": "4a7f45b4",
+   "size": 2051229
+  },
+  {
+   "path": "game/mus_youcantrun.ogg",
+   "crc32": "99271b65",
+   "size": 1965284
+  },
+  {
+   "path": "game/mus_youcantrun_chase.ogg",
+   "crc32": "20f40f2b",
+   "size": 3011922
+  },
+  {
+   "path": "game/options.ini",
+   "crc32": "b21b363f",
+   "size": 150
+  },
+  {
+   "path": "game/sonic-game-over.otf",
+   "crc32": "5d645734",
+   "size": 15628
   },
   {
    "path": "server/DisasterServer.exe",
